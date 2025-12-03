@@ -1,0 +1,4 @@
+* text=auto
+
+*.conf eol=lf
+*.bb eol=lf
